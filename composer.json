@@ -1,0 +1,32 @@
+{
+    "name": "janmensik/pozarnipoplach-lib",
+    "description": "Shared PHP classes for the PozarniPoplach.cz apps (alarm kiosk and admin): Dispatch, DeviceAuth, Ad, Unit.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.2",
+        "janmensik/jmlib": "^2.0",
+        "chillerlan/php-qrcode": "^6.0"
+    },
+    "require-dev": {
+        "pestphp/pest": "^3.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "PozarniPoplach\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "8.2.33"
+        },
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
